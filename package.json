@@ -1,0 +1,22 @@
+{
+  "name": "bolproof",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BolProof \u2014 voice-first record keeping for verbal employment agreements. Jo bola, woh darj hua.",
+  "type": "module",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n server,client -c green,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "node --test shared/parser.test.js server/test/api.test.js",
+    "check": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

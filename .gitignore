@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build output
+client/dist/
+
+# local database (contains personal data — never commit)
+server/data/
+*.db
+*.db.tmp
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log
